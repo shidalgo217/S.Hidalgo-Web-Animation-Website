@@ -1,0 +1,461 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Web animation portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+<a class="skip" href="#home">Skip to content</a>
+<header id="topbar">
+  <div class="wrap">
+    <a class="brand" href="#home" data-go="home"><i></i><span>Steven Hidalgo</span></a>
+    <nav id="nav" aria-label="Site sections">
+      <a href="#home" data-go="home">Home</a>
+      <a href="#design" data-go="design">Design</a>
+      <a href="#week1" data-go="week1">Week 1</a>
+      <a href="#week2" data-go="week2">Week 2</a>
+      <a href="#week3" data-go="week3">Week 3</a>
+      <a href="#week4" data-go="week4">Week 4</a>
+      <a href="#week5" data-go="week5">Week 5</a>
+      <a href="#week6" data-go="week6">Week 6</a>
+      <a href="#reflection" data-go="reflection">Reflection</a>
+    </nav>
+    <div class="tools">
+      <button id="motionBtn" class="tool hide-s" aria-pressed="false" title="Pause or play the page animations">Motion: on</button>
+      <button id="musicBtn" class="tool" aria-pressed="false" title="Play or pause the background music">&#9835; Music: off</button>
+      <button id="menuBtn" class="tool" aria-expanded="false" aria-controls="nav">&#9776; Menu</button>
+    </div>
+  </div>
+  <div id="progress"></div>
+</header>
+<audio id="bgm" src="assets/final-fantasy.mp3" loop preload="none"></audio>
+
+<main>
+<!-- ================= HOME ================= -->
+<div class="hero" id="home" style="scroll-margin-top:var(--nav-h)">
+  <div class="wrap">
+    <div>
+      <p class="kicker">CSS &nbsp;&bull;&nbsp; JAVASCRIPT &nbsp;&bull;&nbsp; CANVAS</p>
+      <h1>Web Page<br>Animation<br><span>Portfolio</span></h1>
+      <p class="name">Steven Hidalgo</p>
+      <p class="meta">WGD-235 Web Animation &middot; December 2026</p>
+      <div class="cta">
+        <a class="btn" href="#week1" data-go="week1">Start with Week 1</a>
+        <a class="btn ghost" href="#design" data-go="design">See the design plan</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="bubble b1"></div><div class="bubble b2"></div><div class="bubble b3"></div><div class="bubble b4"></div>
+      <div class="tiles"><img src="assets/ball1.png" alt=""><img src="assets/ball2.png" alt=""><img src="assets/ball3.png" alt=""></div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= DESIGN PLAN ================= -->
+<section class="block" id="design">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Planning &middot; Weeks 1&ndash;4</span>
+      <h2>Theme, layout and navigation</h2>
+      <p>This portfolio is a single page. Six weekly labs sit in order below, and a fixed menu at the top jumps to any of them. Here is the plan the site was built from.</p>
+    </div>
+    <div class="grid2">
+      <div class="card">
+        <h3>Wireframe</h3>
+        <svg class="wire" viewBox="0 0 720 676" role="img" aria-label="Wireframe: top menu, hero, design plan, six demo rows, reflection and footer">
+          <rect x="0" y="0" width="720" height="36" rx="6" style="fill:var(--blue);stroke:none"/>
+          <text x="14" y="23" style="fill:#fff;font-size:13px;font-weight:700">Steven Hidalgo</text>
+          <text x="250" y="23" style="fill:#fff;font-size:12px">Home  Design  Wk1  Wk2  Wk3  Wk4  Wk5  Wk6  Reflection</text>
+          <rect x="0" y="44" width="720" height="110" rx="6" style="fill:var(--navy);stroke:none"/>
+          <text x="20" y="84" style="fill:#fff;font-size:20px;font-weight:700">Web Page Animation Portfolio</text>
+          <text x="20" y="108" style="fill:#b3bdde;font-size:12px">name, course, date, two buttons</text>
+          <circle cx="560" cy="99" r="34" style="fill:var(--teal);stroke:none"/><circle cx="625" cy="109" r="22" style="fill:var(--orange);stroke:none"/><circle cx="676" cy="94" r="14" style="fill:var(--pink);stroke:none"/>
+          <rect x="0" y="162" width="720" height="72" rx="6" style="fill:var(--card);stroke:var(--line)"/>
+          <text x="14" y="184" style="font-size:12px;font-weight:700">Design plan</text>
+          <rect x="14" y="192" width="214" height="32" rx="4" style="fill:var(--chip);stroke:none"/><rect x="253" y="192" width="214" height="32" rx="4" style="fill:var(--chip);stroke:none"/><rect x="492" y="192" width="214" height="32" rx="4" style="fill:var(--chip);stroke:none"/>
+          <text x="24" y="213" style="font-size:11px">wireframe + sitemap</text><text x="263" y="213" style="font-size:11px">colour palette</text><text x="502" y="213" style="font-size:11px">fonts + branding</text>
+          <g id="wfRows"></g>
+          <rect x="0" y="560" width="720" height="62" rx="6" style="fill:var(--card);stroke:var(--line)"/>
+          <text x="14" y="584" style="font-size:12px;font-weight:700">Reflection</text>
+          <text x="14" y="604" style="font-size:11px">lab progression &middot; what to improve &middot; what I enjoyed &middot; game career</text>
+          <rect x="0" y="630" width="720" height="40" rx="6" style="fill:var(--navy);stroke:none"/>
+          <text x="14" y="655" style="fill:#fff;font-size:12px">Key takeaways + thanks</text>
+        </svg>
+        <p class="cap">Left box in each row is the live demo, right box is the code and notes. Rows are drawn in the order the labs were done.</p>
+      </div>
+      <div class="stack">
+        <div class="card">
+          <h3>Colour palette</h3>
+          <div class="swatches">
+            <div class="sw"><i style="background:#16213e"></i><div><b>Navy</b><span>#16213e</span>Hero, code, footer</div></div>
+            <div class="sw"><i style="background:#3b5bdb"></i><div><b>Blue</b><span>#3b5bdb</span>Links, buttons</div></div>
+            <div class="sw"><i style="background:#26b9c4"></i><div><b>Teal</b><span>#26b9c4</span>Accent</div></div>
+            <div class="sw"><i style="background:#f59f40"></i><div><b>Orange</b><span>#f59f40</span>Highlights</div></div>
+            <div class="sw"><i style="background:#ee5fb0"></i><div><b>Pink</b><span>#ee5fb0</span>Motion accents</div></div>
+            <div class="sw"><i style="background:#ffe94a"></i><div><b>Yellow</b><span>#ffe94a</span>Hero emphasis</div></div>
+          </div>
+          <p class="cap">Cool blues keep the text readable. The warm colours are saved for the things that move.</p>
+        </div>
+        <div class="card">
+          <h3>Type and branding</h3>
+          <div class="typeA">Space Grotesk</div><div class="lbl">Headings</div>
+          <div class="typeB">Inter for body text, with system fonts as a fallback.</div><div class="lbl">Body</div>
+          <p class="cap">The logo is the three coloured balls from Week 1. They return in the hero and the footer.</p>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="margin-top:22px">
+      <h3>Sitemap</h3>
+      <ul class="tree">
+        <li><a href="#home" data-go="home">Home</a> &ndash; title, name, course</li>
+        <li><a href="#design" data-go="design">Design plan</a> &ndash; wireframe, palette, type, sitemap</li>
+        <li><a href="#week1" data-go="week1">Week 1</a> &ndash; CSS keyframes and transitions</li>
+        <li><a href="#week2" data-go="week2">Week 2</a> &ndash; timing functions</li>
+        <li><a href="#week3" data-go="week3">Week 3</a> &ndash; JavaScript and the DOM</li>
+        <li><a href="#week4" data-go="week4">Week 4</a> &ndash; menus and scrolling</li>
+        <li><a href="#week5" data-go="week5">Week 5</a> &ndash; canvas drawing</li>
+        <li><a href="#week6" data-go="week6">Week 6</a> &ndash; animation and click game</li>
+        <li><a href="#reflection" data-go="reflection">Reflection</a> &ndash; progression, improvements, game career</li>
+      </ul>
+      <p class="cap">Navigation: the fixed top menu, the Next-style buttons on the home page, the highlighted current section, and the red Top button that appears after scrolling.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WEEK 1 ================= -->
+<section class="block" id="week1">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow"><span class="wk-badge c1">1</span> Week 1</span>
+      <h2>CSS keyframes and transitions</h2>
+      <p>CSS can animate an element without any JavaScript. An animation runs a sequence, and a transition smooths a change between two states.</p>
+    </div>
+    <div class="grid3" id="w1balls">
+      <div class="card center"><div class="stage"><img class="a1" src="assets/ball1.png" alt="Ball 1, slides right then returns"></div><h3>Animation 1</h3><p>Slides right, then returns</p><pre class="code">#a1 { animation: move1 5s 3; }</pre></div>
+      <div class="card center"><div class="stage"><img class="a2" src="assets/ball2.png" alt="Ball 2, full turn"></div><h3>Animation 2</h3><p>Moves and completes a full turn</p><pre class="code">#a2 { animation: move2 5s 5; }</pre></div>
+      <div class="card center"><div class="stage"><img class="a3" src="assets/ball3.png" alt="Ball 3, moves and rotates"></div><h3>Animation 3</h3><p>Moves left and right while rotating</p><pre class="code">#a3 { animation: move3 5s 5; }</pre></div>
+    </div>
+    <div class="row"><button class="btn" id="replay1" type="button">Replay animations</button><span class="status">The balls repeat 3 or 5 times, then stop.</span></div>
+    <div class="grid2" style="margin-top:22px">
+      <div class="card">
+        <h3>The keyframes</h3>
+<pre class="code">@keyframes move1 {
+  0%   { transform: translateX(0); }
+  50%  { transform: translateX(70px); }
+  100% { transform: translateX(0); }
+}</pre>
+        <div class="track" aria-hidden="true"><span class="dot d0"></span><span class="dot d50"></span><span class="dot d100"></span><i class="runner"></i></div>
+        <div class="labels"><span>0%<br>Start</span><span>50%<br>Move right</span><span>100%<br>Return</span></div>
+        <p class="cap">The browser fills in every frame between the three steps.</p>
+      </div>
+      <div class="card">
+        <h3>Transition on hover</h3>
+        <div class="stage" style="height:160px"><img id="t1" src="assets/ball1.png" alt="Hover over me to rotate" tabindex="0"></div>
+<pre class="code">#t1 { transition: transform 1s; }
+#t1:hover {
+  transform: rotateZ(145deg);
+}</pre>
+        <p class="cap">Hover (or tab to) the ball. Transitions suit buttons, cards and icons.</p>
+      </div>
+    </div>
+    <div class="learned"><b>What it taught me:</b> an animation is a sequence, while a transition is a smooth change between two states.</div>
+  </div>
+</section>
+
+<!-- ================= WEEK 2 ================= -->
+<section class="block" id="week2">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow"><span class="wk-badge c2">2</span> Week 2</span>
+      <h2>Timing functions</h2>
+      <p>Plain CSS shapes replace images. Loops run forever and play back and forth, and custom curves change how the motion feels.</p>
+    </div>
+    <div class="grid2">
+      <div class="card">
+        <h3>A bouncing ball</h3>
+        <div class="bounce-wrap"><div class="ball-track" aria-hidden="true"><i class="ball"></i></div><div class="bounce-labels"><span>from <code>translate3d(0, 0, 0)</code></span><span>to <code>translate3d(0, 275px, 0)</code></span></div></div>
+<pre class="code">#ball {
+  animation: bounce .5s;
+  animation-direction: alternate;
+  animation-iteration-count: infinite;
+  animation-timing-function:
+    cubic-bezier(.5, .05, 1, .5);
+}</pre>
+        <p class="cap"><code>alternate</code> plays forward, then backward, so the ball never stops.</p>
+      </div>
+      <div class="card">
+        <h3>Hover effects</h3>
+        <div class="squares">
+          <div><div class="sq" id="btn1" tabindex="0"></div><p>Colour change<br><code>#btn1</code></p></div>
+          <div><div class="sq" id="btn2" tabindex="0"></div><p>Drop shadow<br><code>#btn2</code></p></div>
+        </div>
+<pre class="code">.sq { transition: all 0.1s ease-in-out; }
+#btn1:hover { background-color: #00FF00; }
+#btn2:hover { filter: drop-shadow(8px 8px 5px gray); }</pre>
+        <p class="cap">Try hovering. The change takes a tenth of a second, which feels instant but smooth.</p>
+      </div>
+    </div>
+    <div class="learned"><b>What it taught me:</b> timing curves such as <code>cubic-bezier</code> control how motion feels, not only where it goes.</div>
+  </div>
+</section>
+
+<!-- ================= WEEK 3 ================= -->
+<section class="block" id="week3">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow"><span class="wk-badge c3">3</span> Week 3</span>
+      <h2>JavaScript and the DOM</h2>
+      <p>Weeks 1 and 2 used CSS alone. Now JavaScript decides when things change, so a click, not a timer, opens and closes a form.</p>
+    </div>
+    <div class="grid2">
+      <div class="card">
+        <h3>Popup form</h3>
+        <div class="popup-demo">
+          <button id="myBtn" class="btn" type="button">Click me</button>
+          <div id="myForm" class="popup"><div class="popup-head"><b>Input Form</b><button id="closeX" type="button" aria-label="Close form">X</button></div><input id="pfName" placeholder="Name" aria-label="Name"><input id="pfEmail" placeholder="Email" aria-label="Email"></div>
+        </div>
+        <p class="cap">Events make the page interactive: the user's action changes what is shown.</p>
+      </div>
+      <div class="card">
+        <h3>The code</h3>
+<pre class="code">myBtn.addEventListener(
+  "click", openForm, false);
+
+function openForm() {
+  myForm.style.display = "block";
+}
+
+function closeMe() {
+  myForm.style.display = "none";
+}</pre>
+        <p class="cap"><code>querySelector()</code> finds elements, <code>addEventListener()</code> reacts to clicks, and <code>style.display</code> shows or hides the form.</p>
+      </div>
+    </div>
+    <div class="learned"><b>What it taught me:</b> JavaScript decides when things change, using <code>querySelector()</code>, <code>addEventListener()</code> and <code>style.display</code>.</div>
+  </div>
+</section>
+
+<!-- ================= WEEK 4 ================= -->
+<section class="block" id="week4">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow"><span class="wk-badge c4">4</span> Week 4</span>
+      <h2>Menus and scrolling</h2>
+      <p>The same DOM skills build a full navigation experience: a menu that slides in, a Top button that appears on scroll, and links that jump to sections. This site's own menu and red Top button work the same way.</p>
+    </div>
+    <div class="grid2">
+      <div class="card">
+        <h3>Try it: click the menu icon</h3>
+        <div class="menu-demo" id="menuDemo">
+          <nav aria-label="Demo menu"><button class="mx" type="button">X</button><a>Home</a><a>News</a><a>Contact</a><a>About</a></nav>
+          <div class="mdmain"><button class="burger" type="button" aria-label="Open demo menu">&#8801;</button><div class="line h"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line s"></div></div>
+        </div>
+<pre class="code">function openMenu() {
+  nav.style.display = "block";
+  myMenu.style.display = "none";
+  main.style.marginLeft = "25%";
+}
+
+window.onscroll = function () {
+  topBtn.style.display =
+    document.documentElement.scrollTop > 25 ? "block" : "none";
+};</pre>
+        <p class="cap"><code>openMenu()</code> shows the nav and pushes the page right; <code>closeMe()</code> undoes it. Scroll this page to see the Top button.</p>
+      </div>
+      <div class="card">
+        <h3>The finished Week 4 page</h3>
+        <img class="shot" src="assets/wk4-closed.png" alt="Week 4 page with the menu closed" loading="lazy">
+        <p class="cap">Menu closed on page load. The icon sits in the corner and the content uses the full width.</p>
+        <img class="shot" style="margin-top:14px" src="assets/wk4-open.png" alt="Week 4 page with the menu open and the Top button showing" loading="lazy">
+        <p class="cap">Menu open and scrolled to News. The green nav is open, the page is shifted right and the red Top button shows.</p>
+      </div>
+    </div>
+    <div class="learned"><b>What it taught me:</b> one event can change several elements at once, and <code>window.onscroll</code> reacts to scrolling.</div>
+  </div>
+</section>
+
+<!-- ================= WEEK 5 ================= -->
+<section class="block" id="week5">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow"><span class="wk-badge c5">5</span> Week 5</span>
+      <h2>Drawing on a canvas</h2>
+      <p>Week 4 moved existing page elements. Week 5 uses JavaScript to draw pixels directly onto a <code>&lt;canvas&gt;</code>.</p>
+    </div>
+    <div class="card">
+      <h3>Live canvas, drawn by this page</h3>
+      <canvas id="w5canvas" class="live" width="1000" height="300" role="img" aria-label="Canvas banner with a gradient, three balls, shadowed title text, a rotated Ride On label and mountain lines"></canvas>
+      <div class="row"><button class="btn" id="redraw5" type="button">Redraw with new colours</button><span class="status">Gradient, scaled images, shadowed text, rotated text and line paths.</span></div>
+    </div>
+    <div class="grid2" style="margin-top:22px">
+      <div class="card">
+        <h3>Gradient background + image</h3>
+<pre class="code">ctx = canvas.getContext('2d');
+
+grd = ctx.createLinearGradient(
+  0, 0, 1000, 300);
+grd.addColorStop(0, "#ffffff");
+grd.addColorStop(1, "#a3c2c2");
+ctx.fillStyle = grd;
+ctx.fillRect(0, 0, 1000, 300);
+
+ctx.drawImage(img, 350, 110, 200, 175);</pre>
+        <h3 style="margin-top:1.2rem">Rotated text + line paths</h3>
+<pre class="code">ctx.save();
+ctx.translate(920, 70);
+ctx.rotate(Math.PI / 2);
+ctx.fillText("Ride On!", 0, 0);
+ctx.restore();
+
+ctx.beginPath();
+ctx.moveTo(startX, startY);
+ctx.lineTo(startX - 50, startY + 30);
+ctx.stroke();</pre>
+      </div>
+      <div class="card">
+        <h3>The original lab: Steeds of Rivendell</h3>
+        <img class="shot" src="assets/wk5-canvas.png" alt="Steeds of Rivendell canvas banner" loading="lazy">
+        <p class="cap">The submitted wk5.html page: a gradient background, three scaled horse images, shadowed title text, a rotated "Ride On!" and mountain lines, all on one 1000 &times; 300 canvas.</p>
+      </div>
+    </div>
+    <div class="learned"><b>What it taught me:</b> drawing with <code>getContext("2d")</code>, and using <code>save()</code> and <code>restore()</code> to keep transforms contained.</div>
+  </div>
+</section>
+
+<!-- ================= WEEK 6 ================= -->
+<section class="block" id="week6">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow"><span class="wk-badge c6">6</span> Week 6</span>
+      <h2>Animation and a click game</h2>
+      <p>A game loop animates the balls and mouse clicks pop them. Bouncing balls change colour at every wall, and the last pop ends the game. Play it here.</p>
+    </div>
+    <div class="card">
+      <h3>Play: pop all five balls</h3>
+      <canvas id="game" class="live game" width="900" height="500" aria-label="Click game: click each bouncing ball to pop it"></canvas>
+      <div class="row"><button class="btn" id="restart" type="button">Restart game</button><p class="status" id="gstatus" aria-live="polite">Balls left: 5</p></div>
+    </div>
+    <div class="grid2" style="margin-top:22px">
+      <div class="card">
+        <h3>Colour change on collision</h3>
+<pre class="code">this.x += this.vX;
+
+if (this.x &lt;= 0 + this.radius ||
+    this.x &gt;= xLimit - this.radius) {
+  this.vX = -this.vX;
+  this.color = getColor();
+}
+
+this.y += this.vY;
+// same test for top/bottom walls</pre>
+        <p class="cap">Each wall hit reverses the velocity and calls <code>getColor()</code>.</p>
+      </div>
+      <div class="card">
+        <h3>Click to burst a ball</h3>
+<pre class="code">burst() {
+  pop.play();
+  this.radius = 0;
+}
+
+balls[i].burst();
+balls.splice(i, 1);
+N_remaining--;
+if (N_remaining &lt;= 0)
+  gOver = true;</pre>
+        <p class="cap"><code>handleClick()</code> finds the clicked ball with <code>getMousePos()</code>; <code>burst()</code> plays the pop sound.</p>
+      </div>
+    </div>
+    <div class="grid2" style="margin-top:22px">
+      <div class="card">
+        <h3>Recorded: game running</h3>
+        <video controls preload="none" poster="assets/wk6-running-poster.png" src="assets/wk6-running.mp4"></video>
+        <p class="cap">Five balls bounce around the canvas, changing colour each time they hit a wall.</p>
+      </div>
+      <div class="card">
+        <h3>Recorded: all balls popped</h3>
+        <video controls preload="none" poster="assets/wk6-click-poster.png" src="assets/wk6-click.mp4"></video>
+        <p class="cap">Each click plays the pop sound. When the last ball is gone, GAME OVER and the score appear.</p>
+      </div>
+    </div>
+    <div class="learned"><b>What it taught me:</b> a <code>requestAnimationFrame</code> loop and a <code>Ball</code> class tie animation and user interaction together.</div>
+  </div>
+</section>
+
+<!-- ================= REFLECTION ================= -->
+<section class="block" id="reflection">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Reflection</span>
+      <h2>How the labs built my skills</h2>
+      <p>The labs turned separate web animation ideas into one set of connected, practical skills.</p>
+    </div>
+    <ol class="timeline">
+      <li><span class="wk-badge c6">1</span><div><b>From CSS to JavaScript</b><p>Weeks 1&ndash;2 taught me to describe motion in CSS. Weeks 3&ndash;4 taught me to trigger it with events and the DOM.</p></div></li>
+      <li><span class="wk-badge c1">2</span><div><b>From the page to the canvas</b><p>Weeks 5&ndash;6 moved me from styling elements to drawing and animating them with code, using classes and loops.</p></div></li>
+      <li><span class="wk-badge c2">3</span><div><b>Build, test, refine</b><p>Every lab followed the same routine: write the code, preview it in the browser, then tune timing, colours and positions. That routine strengthened my debugging.</p></div></li>
+      <li><span class="wk-badge c3">4</span><div><b>Choosing the right tool</b><p>I can now decide when an animation needs keyframes, a transition, a DOM event or a canvas.</p></div></li>
+    </ol>
+
+    <h3 style="margin:40px 0 16px;font-size:1.5rem">What I want to improve or fix, and why</h3>
+    <div class="grid2">
+      <div class="card"><h3>Week 4: smoother, responsive menu</h3><p>Improve: add a CSS transition so the menu slides instead of snapping, and use media queries so the 25% page shift works on phones.</p><p class="why">Why: the page should feel as polished on a small screen as on my desktop.</p></div>
+      <div class="card"><h3>Week 5: scale and reuse</h3><p>Improve: replace hard-coded coordinates with variables and loops, and let the 1000 &times; 300 canvas resize with the window.</p><p class="why">Why: the drawing code repeats itself, and a fixed size cannot fit every screen.</p></div>
+      <div class="card"><h3>Week 6: a more complete game</h3><p>Improve: add a timer, touch support and a difficulty option with more balls. The Restart button in this portfolio is the first step.</p><p class="why">Why: the original ended at GAME OVER with no way to play again, and it had only one level.</p></div>
+      <div class="card"><h3>All pages: accessibility</h3><p>Improve: respect <code>prefers-reduced-motion</code>, make menus usable from the keyboard, and add alt text to every image.</p><p class="why">Why: motion can bother some visitors, and everyone should be able to use the navigation.</p></div>
+    </div>
+
+    <h3 style="margin:40px 0 16px;font-size:1.5rem">What I enjoyed most: Week 6</h3>
+    <div class="grid2">
+      <div class="card">
+        <h3>Animation plus interaction</h3>
+        <ul>
+          <li>It pulled everything together: motion, DOM events and canvas drawing worked in one project.</li>
+          <li>Feedback was immediate. I could change a speed or colour value, refresh, and see the result.</li>
+          <li>It felt like making something playable, not only decorating a page: each click pops a ball with a sound, and the score appears at the end.</li>
+        </ul>
+      </div>
+      <div class="card"><img class="shot" src="assets/wk6-running.png" alt="Week 6 game with five bouncing balls" loading="lazy"><p class="cap">Balls bounce and change colour at every wall; clicking one pops it.</p></div>
+    </div>
+
+    <h3 style="margin:40px 0 16px;font-size:1.5rem">How enjoying the labs supports my game career</h3>
+    <div class="grid2">
+      <div class="card">
+        <h3>Lab skills that carry into games</h3>
+        <div class="skill"><b>Game loop</b> <span>| Week 6</span><p><code>requestAnimationFrame</code> is the heartbeat of every browser game.</p></div>
+        <div class="skill"><b>Movement and collisions</b> <span>| Weeks 2, 6</span><p>Velocity, wall hits and bounce timing are the base of game physics.</p></div>
+        <div class="skill"><b>Player input</b> <span>| Weeks 3, 4, 6</span><p>Click listeners and mouse position let the player act on the game.</p></div>
+        <div class="skill"><b>Drawing sprites</b> <span>| Week 5</span><p><code>drawImage()</code>, scaling and transforms put characters and scenes on screen.</p></div>
+      </div>
+      <div class="card">
+        <h3>How it attracts people</h3>
+        <ul>
+          <li>Playable work invites visitors to click and try it, instead of only reading about it.</li>
+          <li>Motion, sound and instant feedback make a page feel polished and memorable.</li>
+          <li>Six labs show steady growth, and real enthusiasm shows in the finished work.</li>
+        </ul>
+        <p class="takeaway">Enjoying the work keeps me practicing, and that practice becomes a game-ready portfolio.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h2>KEY TAKEAWAYS</h2>
+      <ul>
+        <li>CSS <code>@keyframes</code> describes the motion.</li>
+        <li>The <code>animation</code> property starts and repeats it.</li>
+        <li>Transitions make changes feel smooth when a state changes, such as <code>:hover</code>.</li>
+        <li>Start simple, preview often, and tune the timing.</li>
+        <li>Timing functions change how motion feels.</li>
+      </ul>
+      <p class="thanks">Thanks!</p>
+      <p style="color:#b3bdde;margin:0">Steven Hidalgo &middot; WGD-235 Web Animation &middot; December 2026</p>
+    </div>
+    <div class="tiles" aria-hidden="true"><img src="assets/ball1.png" alt=""><img src="assets/ball2.png" alt=""><img src="assets/ball3.png" alt=""></div>
+  </div>
+</footer>
+<button id="toTop" type="button" aria-label="Back to top">Top</button>
+
+<script src="js/main.js"></script>
+
+</body></html>
